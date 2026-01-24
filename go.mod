@@ -1,6 +1,6 @@
 module github.com/anna-oake/age-plugin-1p-pq
 
-go 1.25.5
+go 1.25
 
 require filippo.io/age v1.3.1
 
